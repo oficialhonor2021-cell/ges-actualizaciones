@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
   <app appid='bhifljehbimnenigeijpbiaibjbhgapl'>
-    <updatecheck codebase='https://raw.githubusercontent.com/TU_USUARIO/ges-actualizaciones/main/ges_auditor.crx' version='20.1' />
+    <updatecheck codebase='https://raw.githubusercontent.com/oficialhonor2021-cell/ges-actualizaciones/main/Auditoria_Web_Scraper.crx' version='20.1' />
   </app>
 </gupdate>
